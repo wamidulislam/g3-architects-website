@@ -8,3 +8,94 @@
   font-weight: 400;
   font-style: normal;
 }
+/* shared styles */
+.display-flex{
+    display: flex;
+}
+/* background color */
+.bg-light{
+    background-color: rgba(255, 144, 14, 0.1);
+}
+/* dark-2 color */
+.text-gray{
+    color: 
+    #424242;
+}
+/* dark-3 color */
+.text-light-grey{
+    color: 
+    #727272;
+}
+.primary-btn{
+    background-color: #FF900E;
+    /* width: 180px;
+    height: 64px; */
+    font-size: 1.25rem;
+    font-weight: 600;
+    border-radius: 8px;
+    border: none;
+    color: #FFFFFF;
+    padding: 20px 25px;
+
+
+}
+
+
+/* single style */
+.brand-name{
+    font-size: 3rem;
+    
+}
+.navbar{
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-item{
+    list-style: none;
+}
+.nav-link{
+    text-decoration: none;
+    margin-right: 30px;
+    font-weight: 500;
+}
+.navbar, .banner{
+    max-width: 1440px;
+    margin: 0 auto;
+}
+/* banner style */
+.banner-content{
+    max-width: 861px;
+    margin: 0 auto;
+    text-align: center;
+    margin-bottom: 50px;
+}
+.banner-title{
+    font-size: 4rem;
+    font-weight: bold;
+}
+.banner-description{
+    font-size: 16;
+}
+.banner-image{
+    width: 100%;
+}
+
+/* hover */
+.primary-btn:hover{
+    background-color: palevioletred;
+    cursor:pointer;
+}
+.nav-link:hover{
+    background-color: palevioletred;
+}
+
+
+
+
+/* header er responsive */
+@media screen and (max-width:576px){
+    .navbar, .nav-links{
+        flex-direction: column;
+    }
+}
